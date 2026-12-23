@@ -16,6 +16,8 @@ launch.
 
 Qimono (TM) reads GTD as concentric circles, from the core outwards:
 
+![How Qimono (TM) applies GTD](assets/gtd-concentric-circles.svg)
+
 | Circle | What lives there | Where |
 |---|---|---|
 | FUNDAMENTO | why, rules, reference | [qimono-repos/fundamento](https://github.com/qimono-repos/fundamento) |
