@@ -59,5 +59,6 @@ The full picture lives in FUNDAMENTO: `wiki/concepts/gtd-at-qimono.md`.
 | `inbox/` | quick captures as markdown, emptied at every review |
 | `incubator/` | someday/maybe ideas, one file each (the *kovejo*) |
 | `reviews/` | one weekly review note per week, `YYYY-Www.md` |
+| `skills/` | roles any LLM can take, such as the [master of ceremonies](skills/mc__as__scrum-master.md) |
 | `wiki/` | LLM wiki for this repository (P12) |
 | `assets/` | pictures |
