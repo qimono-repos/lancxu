@@ -17,13 +17,14 @@ rules in [FUNDAMENTO](https://github.com/qimono-repos/fundamento) (AGENTS.md and
   open a Linear issue for it: the Free plan has 250 issues.
 - **Launch:** when an idea becomes real, open its first next action in Linear,
   link it in the idea file, and set the file's `status: launched`.
-- **Review:** the weekly review writes `reviews/YYYY-Www.md` from
+- **Review:** once per ISO week, non-negotiable; the day is negotiable by the
+  members' availability, and late beats skipped. The weekly review writes `reviews/YYYY-Www.md` from
   [the template](reviews/_template.md).
 
 ## Rules
 
-1. Never commit secrets or personal data. The repository is private, but
-   issues sync to Linear.
+1. Never commit secrets or personal data. LANCXU is a public board, and its
+   issues sync two-way with Linear.
 2. Commit author for Claude: `Claude_at_Qimono <claude@qimono.vip>`.
    Always commit, always push (P4).
 3. Pull requests that finish an issue say `Fixes QIM-n`.

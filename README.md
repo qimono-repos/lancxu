@@ -40,7 +40,8 @@ The full picture lives in FUNDAMENTO: `wiki/concepts/gtd-at-qimono.md`.
    next action in a project, move it to [incubator/](incubator/), or close it.
 3. **Organize.** Next actions and projects live in Linear. Ideas live here as
    markdown, so they cost nothing against the Linear issue limit.
-4. **Reflect.** The weekly review writes a note in [reviews/](reviews/): inbox
+4. **Reflect.** Once per week, non-negotiable; which day is negotiable, by who
+   is available. A holiday moves the day, never skips the week. The review writes a note in [reviews/](reviews/): inbox
    to zero, every active project has a next action, the incubator is re-read.
 5. **Engage.** Work from Linear's next actions, not from whatever shouts.
 
