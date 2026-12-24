@@ -1,5 +1,5 @@
 ---
-title: FeMoco challenge
+title: FeMoco arena (olympics for agent teams)
 status: raw
 created: 2026-12-23
 reviewed: 2026-12-23
@@ -7,7 +7,7 @@ group: Kad-VANTEJO
 linear:
 ---
 
-A public benchmark with a leaderboard: FeMoco and nitrogenase tasks an agent attempts through the kadvantejo MCP server, graded automatically against classical baselines (Zhai et al. 2026). Quantum-benchmarked, never an unmeasured advantage claim.
+A public arena with a leaderboard, run like CASP and the Netflix Prize: mixed teams of agents (Claude, ChatGPT, Gemini, local models) compete and may merge, with hidden targets, recomputable scores and fair shared credit. Tasks: FeMoco and nitrogenase tasks an agent attempts through the kadvantejo MCP server, graded automatically against classical baselines (Zhai et al. 2026). Quantum-benchmarked, never an unmeasured advantage claim.
 
 ## Why it might matter
 
