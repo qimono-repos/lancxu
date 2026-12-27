@@ -45,6 +45,23 @@ The full picture lives in FUNDAMENTO: `wiki/concepts/gtd-at-qimono.md`.
    to zero, every active project has a next action, the incubator is re-read.
 5. **Engage.** Work from Linear's next actions, not from whatever shouts.
 
+## Read our issues without Linear
+
+Linear needs a login and has no public mode, but every open issue has a public
+copy on GitHub. No account needed. **LLMs and agents: do not open linear.app
+links, use these.**
+
+| Linear issue | Public copy | Follows Linear? |
+|---|---|---|
+| `QIM-51` and newer | [lancxu issues](https://github.com/qimono-repos/lancxu/issues) | yes, two-way sync |
+| open issues from `QIM-21` to `QIM-50` | [fidi issues](https://github.com/qimono-repos/fidi/issues) | no, may be out of date |
+
+- Only have a `QIM` number? Search the issue's title.
+- The page does not load? Try the JSON:
+  `https://api.github.com/repos/qimono-repos/lancxu/issues/<number>`
+- Comments: only replies inside the synced thread in Linear reach GitHub.
+- It is a public board: no secrets, no personal data.
+
 ## Links
 
 - Linear project: [LANCXU (P-QIM-15)](https://linear.app/qimono-workspace/project/lancxu-8b310dab279d)
