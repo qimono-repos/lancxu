@@ -17,9 +17,26 @@ rules in [FUNDAMENTO](https://github.com/qimono-repos/fundamento) (AGENTS.md and
   open a Linear issue for it: the Free plan has 250 issues.
 - **Launch:** when an idea becomes real, open its first next action in Linear,
   link it in the idea file, and set the file's `status: launched`.
+  If it needs its own repository, follow "New repositories" below.
 - **Review:** once per ISO week, non-negotiable; the day is negotiable by the
   members' availability, and late beats skipped. The weekly review writes `reviews/YYYY-Www.md` from
   [the template](reviews/_template.md).
+
+## New repositories
+
+An idea that launches may need a repository. **It is born with `trunk` as its
+default branch, no exceptions.**
+
+1. First check that it does not belong in an existing group monorepo (FIDI,
+   Kad-VANTEJO, BORSO, MARKO, TROVU). Then it is a folder, not a repository.
+2. Create it with the
+   [`new-repo` script](https://github.com/qimono-repos/dotfiles/tree/trunk/scripts/new-repo)
+   from dotfiles, never by hand.
+3. Do not mark the idea `launched` until GitHub answers `trunk` to
+   `gh api repos/qimono-repos/NAME --jq .default_branch`.
+
+The full steps are in FUNDAMENTO:
+[create a repository](https://github.com/qimono-repos/fundamento/blob/trunk/wiki/knowledge-transfer/create-a-repository.md).
 
 ## Rules
 
