@@ -50,4 +50,4 @@ This standard is initiative-scoped. For another initiative, retain the `QI-` sta
 
 ## Current Borso allocation
 
-The initial Borso Watch Companion issue set adopts the sequence beginning at `QI-BORSO-000-001`. The mapping is maintained in Linear issue titles and in the Borso project issue index; do not allocate a second number to an existing issue.
+The initial Borso Watch Companion issue set adopts the sequence beginning at `QI-BORSO-000-001`. See the [Borso Watch Companion issue index](borso-watch-issue-index.md) for the canonical-to-Linear mapping. Do not allocate a second number to an existing issue.
