@@ -49,8 +49,7 @@ The full picture lives in FUNDAMENTO: `wiki/concepts/gtd-at-qimono.md`.
 
 Qimono initiative issues use the canonical title prefix
 `QI-INITIATIVE-NNN-NNN`. For example, Borso uses
-`QI-BORSO-000-001`. The complete allocation rules and Linear identifier
-distinction are documented in [wiki/linear-issue-naming.md](wiki/linear-issue-naming.md).
+`QI-BORSO-000-001`. The complete allocation rules are in [wiki/linear-issue-naming.md](wiki/linear-issue-naming.md), and the active Borso Watch Companion mapping is in [wiki/borso-watch-issue-index.md](wiki/borso-watch-issue-index.md).
 
 ## Read our issues without Linear
 
