@@ -42,12 +42,14 @@ All canonical IDs follow [the Qimono Linear issue naming standard](linear-issue-
 | QI-BORSO-000-025 | QIM-107 | GraphQL and MCP VPS deployment |
 | QI-BORSO-000-026 | QIM-108 | MongoDB migration to the VPS |
 | QI-BORSO-000-027 | QIM-109 | Cross-interface contract and end-to-end tests |
+| QI-BORSO-000-028 | QIM-110 | Verified 24-hour market-price series |
+| QI-BORSO-000-029 | QIM-111 | GraphQL authentication and client authorization |
 
 ## Layer view
 
-- **Frontend:** 012–016, 007–010, 013–016.
-- **Backend/domain/data:** 002, 017–018, 023–024, 026.
-- **Interface/API:** 003–006, 019–022.
+- **Frontend:** 007–016, including swipe shell, home donut, asset screens, simulations, and vertical dashboards.
+- **Backend/domain/data:** 002, 017–018, 023–024, 026, 028.
+- **Interface/API:** 003–006, 019–022, 029.
 - **Integration and verification:** 008–009, 013, 027.
 - **Infrastructure:** 025–026.
 
