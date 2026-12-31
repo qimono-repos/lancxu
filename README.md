@@ -45,6 +45,13 @@ The full picture lives in FUNDAMENTO: `wiki/concepts/gtd-at-qimono.md`.
    to zero, every active project has a next action, the incubator is re-read.
 5. **Engage.** Work from Linear's next actions, not from whatever shouts.
 
+## Linear issue naming
+
+Qimono initiative issues use the canonical title prefix
+`QI-INITIATIVE-NNN-NNN`. For example, Borso uses
+`QI-BORSO-000-001`. The complete allocation rules and Linear identifier
+distinction are documented in [wiki/linear-issue-naming.md](wiki/linear-issue-naming.md).
+
 ## Read our issues without Linear
 
 Linear needs a login and has no public mode, but every open issue has a public
